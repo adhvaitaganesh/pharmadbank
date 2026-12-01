@@ -1,7 +1,7 @@
 # What is it ❓
 PharmaDBank is a web-based platform for structured and collaborative research data management in academic environments.. Researchers or data scientists can perform CRUD operations on data, and can also assess the validity of data by creating posts on data sets or ML models or by rating data sets or ML models. 
 
-#please use this updated in-development branch instead of the main
+### please use this updated in-development branch instead of the main
 
 # Running 🏃
 Note the following instructions are designed for *nix machines.
